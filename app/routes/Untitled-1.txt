@@ -1,0 +1,6 @@
+
+
+
+
+
+id, shopifyId, imageUrl, shop, title, description, vendor, status, createdAt, updatedAt
